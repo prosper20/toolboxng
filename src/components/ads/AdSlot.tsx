@@ -24,10 +24,10 @@ export const AdSlot = (props: {
   if (!client) {
     return (
       <div
-        className={`${wrapperClass} flex items-center justify-center rounded border border-dashed border-neutral-300 text-xs text-neutral-400`}
+        className={`${wrapperClass} flex items-center justify-center rounded-2xl border border-dashed border-line bg-surface-2/40 text-[11px] font-medium uppercase tracking-wider text-ink-4`}
         style={style}
       >
-        Ad slot: {props.slot}
+        Ad slot · {props.slot}
       </div>
     );
   }

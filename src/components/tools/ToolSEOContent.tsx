@@ -3,9 +3,11 @@
  * prose-friendly typography and the section heading.
  */
 export const ToolSEOContent = (props: { title?: string; children: React.ReactNode }) => (
-  <section className="mt-12">
-    <h2 className="text-2xl font-bold text-neutral-900">{props.title ?? 'About this tool'}</h2>
-    <div className="mt-4 space-y-4 text-base leading-relaxed text-neutral-700 [&_a]:font-medium [&_a]:text-neutral-900 [&_a]:underline [&_h3]:mt-6 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-neutral-900 [&_li]:mt-1 [&_strong]:text-neutral-900 [&_ul]:mt-2 [&_ul]:list-disc [&_ul]:pl-6">
+  <section className="mt-16">
+    <h2 className="text-[28px] font-semibold tracking-tight text-ink">
+      {props.title ?? 'About this tool'}
+    </h2>
+    <div className="mt-6 max-w-3xl space-y-5 text-[16px] leading-[1.7] text-ink-2 [&_a]:font-medium [&_a]:text-brand-strong [&_a]:underline [&_a]:underline-offset-2 [&_code]:rounded [&_code]:bg-surface-2 [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:font-mono [&_code]:text-[14px] [&_h3]:mt-8 [&_h3]:text-[20px] [&_h3]:font-semibold [&_h3]:tracking-tight [&_h3]:text-ink [&_li]:mt-1.5 [&_li]:leading-relaxed [&_strong]:font-semibold [&_strong]:text-ink [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-6">
       {props.children}
     </div>
   </section>

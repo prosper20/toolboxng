@@ -52,7 +52,7 @@ export default function RootLayout(props: { children: React.ReactNode }) {
         {clarityId ? <link rel="preconnect" href="https://www.clarity.ms" /> : null}
         {adsenseClient ? <link rel="preconnect" href="https://pagead2.googlesyndication.com" /> : null}
       </head>
-      <body className="flex min-h-screen flex-col bg-white text-neutral-900 antialiased">
+      <body className="flex min-h-screen flex-col bg-page text-ink antialiased">
         <Analytics />
         <AdSenseScript />
         <Header />

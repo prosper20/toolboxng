@@ -8,14 +8,17 @@ import { CATEGORIES } from '@/utils/tools/categories';
 export const ToolHeader = (props: { tool: ToolConfig }) => {
   const category = CATEGORIES[props.tool.category];
   return (
-    <div className="mb-8">
-      <p className="mb-3 text-sm font-medium text-neutral-600">
-        {category.icon} {category.label}
+    <div className="mb-10">
+      <p className="mb-4 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 text-[12px] font-medium text-brand-strong">
+        <span aria-hidden="true">{category.icon}</span>
+        {category.label}
       </p>
-      <h1 className="text-4xl font-bold tracking-tight text-neutral-900 sm:text-5xl">
+      <h1 className="text-[36px] font-bold leading-[1.1] tracking-tight text-ink sm:text-[44px]">
         {props.tool.title}
       </h1>
-      <p className="mt-3 max-w-2xl text-lg text-neutral-700">{props.tool.description}</p>
+      <p className="mt-4 max-w-2xl text-[19px] leading-relaxed text-ink-3">
+        {props.tool.description}
+      </p>
     </div>
   );
 };

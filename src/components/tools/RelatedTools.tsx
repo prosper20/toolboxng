@@ -12,9 +12,9 @@ export const RelatedTools = (props: { tool: ToolConfig }) => {
     return null;
   }
   return (
-    <section className="mt-12">
-      <h2 className="text-2xl font-bold text-neutral-900">Related tools</h2>
-      <div className="mt-4">
+    <section className="mt-16">
+      <h2 className="text-[28px] font-semibold tracking-tight text-ink">Related tools</h2>
+      <div className="mt-6">
         <ToolGrid tools={related} />
       </div>
     </section>

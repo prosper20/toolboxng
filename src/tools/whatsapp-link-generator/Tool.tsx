@@ -60,8 +60,11 @@ export const WhatsAppLinkGenerator = () => {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const inputClass =
+    'w-full rounded-xl border border-line bg-surface px-4 py-3 text-[15px] text-ink shadow-soft transition-all placeholder:text-ink-4 focus:border-brand focus:outline-none focus:ring-4 focus:ring-brand/15';
+
   return (
-    <div className="rounded-xl border border-neutral-200 bg-white p-6 shadow-sm sm:p-8">
+    <div className="rounded-3xl border border-line bg-surface p-7 shadow-card sm:p-10">
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -69,19 +72,17 @@ export const WhatsAppLinkGenerator = () => {
             handleOpen();
           }
         }}
-        className="space-y-5"
+        className="space-y-6"
       >
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-[200px_1fr]">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-[220px_1fr]">
           <div>
-            <label htmlFor="wa-country" className="mb-1 block text-sm font-medium text-neutral-900">
+            <label
+              htmlFor="wa-country"
+              className="mb-2 block text-[13px] font-medium text-ink"
+            >
               Country
             </label>
-            <select
-              id="wa-country"
-              value={dial}
-              onChange={(e) => setDial(e.target.value)}
-              className="w-full rounded-md border border-neutral-300 bg-white px-3 py-2 text-base text-neutral-900 focus:border-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900/10"
-            >
+            <select id="wa-country" value={dial} onChange={(e) => setDial(e.target.value)} className={inputClass}>
               {COUNTRIES.map((c) => (
                 <option key={`${c.code}-${c.dial}`} value={c.dial}>
                   {c.name} (+{c.dial})
@@ -90,7 +91,7 @@ export const WhatsAppLinkGenerator = () => {
             </select>
           </div>
           <div>
-            <label htmlFor="wa-phone" className="mb-1 block text-sm font-medium text-neutral-900">
+            <label htmlFor="wa-phone" className="mb-2 block text-[13px] font-medium text-ink">
               Phone number
             </label>
             <input
@@ -101,15 +102,15 @@ export const WhatsAppLinkGenerator = () => {
               onChange={(e) => setPhone(e.target.value)}
               placeholder="8012345678"
               autoComplete="off"
-              className="w-full rounded-md border border-neutral-300 bg-white px-3 py-2 text-base text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900/10"
+              className={inputClass}
             />
-            <p className="mt-1 text-xs text-neutral-500">Digits only. No spaces or dashes.</p>
+            <p className="mt-1.5 text-[12px] text-ink-4">Digits only. No spaces or dashes.</p>
           </div>
         </div>
 
         <div>
-          <label htmlFor="wa-message" className="mb-1 block text-sm font-medium text-neutral-900">
-            Message (optional)
+          <label htmlFor="wa-message" className="mb-2 block text-[13px] font-medium text-ink">
+            Message <span className="font-normal text-ink-4">(optional)</span>
           </label>
           <textarea
             id="wa-message"
@@ -117,45 +118,55 @@ export const WhatsAppLinkGenerator = () => {
             onChange={(e) => setMessage(e.target.value)}
             rows={3}
             placeholder="Hello, I'm interested in…"
-            className="w-full rounded-md border border-neutral-300 bg-white px-3 py-2 text-base text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900/10"
+            className={`${inputClass} resize-y`}
           />
         </div>
 
         <div>
-          <label htmlFor="wa-link" className="mb-1 block text-sm font-medium text-neutral-900">
+          <label htmlFor="wa-link" className="mb-2 block text-[13px] font-medium text-ink">
             Your link
           </label>
-          <input
-            id="wa-link"
-            type="text"
-            readOnly
-            value={link}
-            onFocus={(e) => e.currentTarget.select()}
-            className="w-full rounded-md border border-neutral-200 bg-neutral-50 px-3 py-2 font-mono text-sm text-neutral-900 focus:outline-none focus:ring-2 focus:ring-neutral-900/10"
-          />
+          <div className="flex items-center gap-2 rounded-xl border border-line bg-surface-2 px-4 py-3">
+            <span
+              aria-hidden="true"
+              className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand-strong"
+            >
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" className="size-3.5">
+                <path d="M9 13 5 9l1.4-1.4L9 10.2l4.6-4.6L15 7l-6 6Z" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <input
+              id="wa-link"
+              type="text"
+              readOnly
+              value={link}
+              onFocus={(e) => e.currentTarget.select()}
+              className="w-full bg-transparent font-mono text-[13px] text-ink focus:outline-none"
+            />
+          </div>
         </div>
 
-        <div className="flex flex-wrap gap-3">
-          <button
-            type="button"
-            onClick={handleCopy}
-            disabled={!isReady}
-            className="inline-flex items-center justify-center rounded-md border border-neutral-300 bg-white px-4 py-2 text-sm font-medium text-neutral-900 transition hover:border-neutral-900 disabled:cursor-not-allowed disabled:opacity-50"
-          >
-            {copied ? 'Copied!' : 'Copy link'}
-          </button>
+        <div className="flex flex-wrap gap-3 pt-2">
           <button
             type="submit"
             disabled={!isReady}
-            className="inline-flex items-center justify-center rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex items-center justify-center rounded-full bg-brand px-6 py-2.5 text-[14px] font-medium text-white shadow-soft transition-all duration-150 hover:bg-brand-strong hover:shadow-card-hover disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-brand disabled:hover:shadow-soft"
           >
             Open WhatsApp
           </button>
           <button
             type="button"
+            onClick={handleCopy}
+            disabled={!isReady}
+            className="inline-flex items-center justify-center rounded-full border border-line bg-surface px-6 py-2.5 text-[14px] font-medium text-ink shadow-soft transition-all duration-150 hover:border-line-strong hover:bg-surface-2 disabled:cursor-not-allowed disabled:opacity-50"
+          >
+            {copied ? 'Copied' : 'Copy link'}
+          </button>
+          <button
+            type="button"
             onClick={handleShare}
             disabled={!isReady}
-            className="inline-flex items-center justify-center rounded-md border border-neutral-300 bg-white px-4 py-2 text-sm font-medium text-neutral-900 transition hover:border-neutral-900 disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex items-center justify-center rounded-full border border-line bg-surface px-6 py-2.5 text-[14px] font-medium text-ink shadow-soft transition-all duration-150 hover:border-line-strong hover:bg-surface-2 disabled:cursor-not-allowed disabled:opacity-50"
           >
             Share
           </button>

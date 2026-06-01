@@ -10,16 +10,20 @@ export const ToolCard = (props: { tool: ToolConfig }) => {
   return (
     <Link
       href={`/tool/${props.tool.slug}`}
-      className="group block rounded-lg border border-neutral-200 bg-white p-5 transition hover:border-neutral-900 hover:shadow-sm"
+      className="group block rounded-2xl border border-line bg-surface p-6 shadow-soft transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-line-strong hover:shadow-card-hover"
     >
-      <div className="mb-3 flex items-center gap-2 text-2xl" aria-hidden="true">
+      <div className="mb-4 text-2xl" aria-hidden="true">
         {props.tool.icon ?? category.icon}
       </div>
-      <h3 className="text-base font-semibold text-neutral-900 group-hover:underline">
+      <h3 className="text-[15px] font-semibold tracking-tight text-ink transition-colors group-hover:text-brand">
         {props.tool.title}
       </h3>
-      <p className="mt-2 line-clamp-2 text-sm text-neutral-600">{props.tool.description}</p>
-      <p className="mt-3 text-xs font-medium text-neutral-500">{category.label}</p>
+      <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink-3">
+        {props.tool.description}
+      </p>
+      <p className="mt-4 text-[11px] font-medium uppercase tracking-wider text-ink-4">
+        {category.label}
+      </p>
     </Link>
   );
 };

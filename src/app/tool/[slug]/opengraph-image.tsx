@@ -13,7 +13,8 @@ export function generateStaticParams() {
 
 /**
  * Dynamic Open Graph image per tool — a 1200x630 card with the tool title,
- * description, and category label rendered as a clean black-on-white card.
+ * description, and category label rendered in the ToolboxNG brand palette
+ * (off-white surface, deep navy ink, emerald accent).
  */
 export default async function OgImage(props: { params: Promise<{ slug: string }> }) {
   const { slug } = await props.params;
@@ -32,18 +33,50 @@ export default async function OgImage(props: { params: Promise<{ slug: string }>
           justifyContent: 'space-between',
           width: '100%',
           height: '100%',
-          backgroundColor: '#ffffff',
-          color: '#171717',
-          padding: '64px',
-          fontFamily: 'system-ui, sans-serif',
+          backgroundColor: '#fbfbfd',
+          color: '#0f172a',
+          padding: '72px',
+          fontFamily: 'system-ui, -apple-system, "SF Pro Text", Helvetica, Arial, sans-serif',
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', fontSize: 28, color: '#525252' }}>
-          {category.icon} {category.label}
+        <div
+          style={{
+            display: 'flex',
+            alignSelf: 'flex-start',
+            alignItems: 'center',
+            gap: 10,
+            fontSize: 22,
+            fontWeight: 500,
+            color: '#16a34a',
+            backgroundColor: 'rgba(34, 197, 94, 0.1)',
+            padding: '10px 18px',
+            borderRadius: 999,
+          }}
+        >
+          <span>{category.icon}</span>
+          <span>{category.label}</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ fontSize: 72, fontWeight: 700, lineHeight: 1.1 }}>{tool.title}</div>
-          <div style={{ marginTop: 24, fontSize: 32, color: '#404040', lineHeight: 1.3 }}>
+          <div
+            style={{
+              fontSize: 80,
+              fontWeight: 700,
+              lineHeight: 1.05,
+              letterSpacing: '-0.03em',
+              color: '#0f172a',
+            }}
+          >
+            {tool.title}
+          </div>
+          <div
+            style={{
+              marginTop: 28,
+              fontSize: 30,
+              color: '#475569',
+              lineHeight: 1.4,
+              maxWidth: 960,
+            }}
+          >
             {tool.description}
           </div>
         </div>
@@ -52,13 +85,23 @@ export default async function OgImage(props: { params: Promise<{ slug: string }>
             display: 'flex',
             justifyContent: 'space-between',
             alignItems: 'center',
-            fontSize: 28,
-            color: '#525252',
-            borderTop: '2px solid #171717',
-            paddingTop: 24,
+            fontSize: 22,
+            color: '#64748b',
+            paddingTop: 28,
+            borderTop: '1px solid rgba(15, 23, 42, 0.08)',
           }}
         >
-          <span style={{ fontWeight: 700, color: '#171717' }}>{SITE.name}</span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <div
+              style={{
+                width: 12,
+                height: 12,
+                borderRadius: 999,
+                backgroundColor: '#22c55e',
+              }}
+            />
+            <span style={{ fontWeight: 600, color: '#0f172a' }}>{SITE.name}</span>
+          </div>
           <span>{SITE.domain}</span>
         </div>
       </div>

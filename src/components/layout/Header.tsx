@@ -7,21 +7,24 @@ import { SITE } from '@/utils/site';
  * of links on the right. No mega menus, no sign-in CTA — this is a utility site.
  */
 export const Header = () => (
-  <header className="border-b border-neutral-200 bg-white">
+  <header className="sticky top-0 z-40 border-b border-line bg-page/85 backdrop-blur-xl backdrop-saturate-150">
     <Container>
-      <div className="flex h-16 items-center justify-between">
-        <Link href="/" className="text-xl font-bold tracking-tight text-neutral-900">
+      <div className="flex h-14 items-center justify-between">
+        <Link
+          href="/"
+          className="text-[17px] font-semibold tracking-tight text-ink transition-colors hover:text-brand"
+        >
           {SITE.name}
         </Link>
         <nav aria-label="Primary">
-          <ul className="flex items-center gap-6 text-sm font-medium text-neutral-700">
+          <ul className="flex items-center gap-8 text-[13px] font-medium text-ink-3">
             <li>
-              <Link href="/" className="hover:text-neutral-900">
+              <Link href="/" className="transition-colors hover:text-ink">
                 Tools
               </Link>
             </li>
             <li>
-              <Link href="/#categories" className="hover:text-neutral-900">
+              <Link href="/#categories" className="transition-colors hover:text-ink">
                 Categories
               </Link>
             </li>

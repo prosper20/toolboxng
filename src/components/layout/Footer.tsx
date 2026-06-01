@@ -6,21 +6,21 @@ import { SITE } from '@/utils/site';
  * Site footer. Single row of secondary links and a copyright line.
  */
 export const Footer = () => (
-  <footer className="mt-24 border-t border-neutral-200 bg-white">
+  <footer className="mt-24 border-t border-line bg-surface-2/40">
     <Container>
-      <div className="flex flex-col gap-4 py-8 text-sm text-neutral-600 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-4 py-10 text-[13px] text-ink-3 sm:flex-row sm:items-center sm:justify-between">
         <p>
           © {new Date().getFullYear()} {SITE.name}. Free online tools.
         </p>
         <nav aria-label="Footer">
-          <ul className="flex flex-wrap items-center gap-6">
+          <ul className="flex flex-wrap items-center gap-8">
             <li>
-              <Link href="/" className="hover:text-neutral-900">
+              <Link href="/" className="transition-colors hover:text-ink">
                 All tools
               </Link>
             </li>
             <li>
-              <Link href="/sitemap.xml" className="hover:text-neutral-900">
+              <Link href="/sitemap.xml" className="transition-colors hover:text-ink">
                 Sitemap
               </Link>
             </li>
