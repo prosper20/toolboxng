@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+html {
+  background-color: #ffffff;
+  color: #171717;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
