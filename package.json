@@ -29,7 +29,7 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@chromatic-com/playwright": "^0.14.2",
+    "@chromatic-com/playwright": "^0.14.4",
     "@commitlint/cli": "^21.0.1",
     "@commitlint/config-conventional": "^21.0.1",
     "@commitlint/prompt-cli": "^21.0.1",
@@ -54,7 +54,7 @@
     "cross-env": "^10.1.0",
     "knip": "^6.14.2",
     "lefthook": "^2.1.8",
-    "oxfmt": "^0.51.0",
+    "oxfmt": "^0.52.0",
     "oxlint": "^1.66.0",
     "oxlint-tsgolint": "^0.23.0",
     "rimraf": "^6.1.3",
