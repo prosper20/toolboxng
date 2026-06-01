@@ -12,6 +12,7 @@ export const Env = createEnv({
     NEXT_PUBLIC_CLARITY_ID: z.string().optional(),
     NEXT_PUBLIC_ADSENSE_CLIENT: z.string().optional(),
     NEXT_PUBLIC_SENTRY_ENABLED: z.enum(['true', 'false']).optional(),
+    NEXT_PUBLIC_SENTRY_DSN: z.string().optional(),
   },
   shared: {
     NODE_ENV: z.enum(['test', 'development', 'production']).optional(),
@@ -24,6 +25,7 @@ export const Env = createEnv({
     NEXT_PUBLIC_CLARITY_ID: process.env.NEXT_PUBLIC_CLARITY_ID,
     NEXT_PUBLIC_ADSENSE_CLIENT: process.env.NEXT_PUBLIC_ADSENSE_CLIENT,
     NEXT_PUBLIC_SENTRY_ENABLED: process.env.NEXT_PUBLIC_SENTRY_ENABLED,
+    NEXT_PUBLIC_SENTRY_DSN: process.env.NEXT_PUBLIC_SENTRY_DSN,
     NODE_ENV: process.env.NODE_ENV,
   },
 });

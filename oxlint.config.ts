@@ -2,10 +2,9 @@ import { defineConfig } from 'oxlint';
 import core from 'ultracite/oxlint/core';
 import next from 'ultracite/oxlint/next';
 import react from 'ultracite/oxlint/react';
-import vitest from 'ultracite/oxlint/vitest';
 
 export default defineConfig({
-  extends: [core, react, next, vitest],
+  extends: [core, react, next],
   rules: {
     'no-warning-comments': 'off', // Allow TODO and FIXME comments
     'no-inline-comments': 'off', // Allow nearby comments
@@ -18,7 +17,7 @@ export default defineConfig({
     'typescript/no-unsafe-member-access': 'off', // Allow member access on implicit `any` values
     'typescript/strict-boolean-expressions': 'off', // Allow non-boolean conditional checks
     'typescript/consistent-type-definitions': ['error', 'type'], // Use `type` instead of `interface`
-    'typescript/no-misused-promises': 'off', // React Hook Form's handleSubmit returns a Promise-typed handler
+    'typescript/no-misused-promises': 'off',
     'typescript/strict-void-return': 'off', // Allow functions returning Promise<void> where void functions are expected
     'typescript/prefer-regexp-exec': 'off', // Allow use of String#match
 
