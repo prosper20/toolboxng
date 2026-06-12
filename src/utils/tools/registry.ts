@@ -1,4 +1,12 @@
+import { ageCalculator } from '@/tools/age-calculator';
+import { caseConverter } from '@/tools/case-converter';
+import { clickToCallLinkGenerator } from '@/tools/click-to-call-link-generator';
+import { percentageCalculator } from '@/tools/percentage-calculator';
+import { qrCodeGenerator } from '@/tools/qr-code-generator';
+import { vatCalculator } from '@/tools/vat-calculator';
 import { whatsappLinkGenerator } from '@/tools/whatsapp-link-generator';
+import { whatsappQrCodeGenerator } from '@/tools/whatsapp-qr-code-generator';
+import { wordCounter } from '@/tools/word-counter';
 import type { ToolConfig } from './types';
 
 /**
@@ -14,6 +22,14 @@ import type { ToolConfig } from './types';
  */
 export const TOOLS: Record<string, ToolConfig> = {
   [whatsappLinkGenerator.slug]: whatsappLinkGenerator,
+  [whatsappQrCodeGenerator.slug]: whatsappQrCodeGenerator,
+  [qrCodeGenerator.slug]: qrCodeGenerator,
+  [clickToCallLinkGenerator.slug]: clickToCallLinkGenerator,
+  [wordCounter.slug]: wordCounter,
+  [caseConverter.slug]: caseConverter,
+  [ageCalculator.slug]: ageCalculator,
+  [percentageCalculator.slug]: percentageCalculator,
+  [vatCalculator.slug]: vatCalculator,
 };
 
 /**

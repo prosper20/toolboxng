@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import type { FaqItem, ToolConfig } from '@/utils/tools/types';
+import type { Category, FaqItem, ToolConfig } from '@/utils/tools/types';
 import { SITE, getSiteUrl } from '@/utils/site';
 
 /**
@@ -53,6 +53,48 @@ export const buildSoftwareApplicationJsonLd = (tool: ToolConfig) => {
     },
   };
 };
+
+/**
+ * Builds full Metadata for a category landing page: title, description, OG,
+ * Twitter, canonical.
+ */
+export const buildCategoryMetadata = (category: Category): Metadata => {
+  const url = `${getSiteUrl()}/category/${category.slug}`;
+  const title = `${category.label} Tools | ${SITE.shortName}`;
+  return {
+    title,
+    description: category.description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: 'website',
+      url,
+      title,
+      description: category.description,
+      siteName: SITE.name,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description: category.description,
+      site: SITE.twitterHandle,
+    },
+  };
+};
+
+/**
+ * Builds BreadcrumbList JSON-LD from an ordered list of crumbs (each with an
+ * absolute URL). Eligible for breadcrumb rich results.
+ */
+export const buildBreadcrumbJsonLd = (crumbs: { name: string; url: string }[]) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((crumb, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: crumb.name,
+    item: crumb.url,
+  })),
+});
 
 /**
  * Builds FAQPage JSON-LD. Returns null when there are no FAQ items so callers

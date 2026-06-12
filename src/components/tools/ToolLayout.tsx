@@ -4,6 +4,7 @@ import { Breadcrumbs } from '@/components/tools/Breadcrumbs';
 import { FAQSection } from '@/components/tools/FAQSection';
 import { RelatedTools } from '@/components/tools/RelatedTools';
 import { ToolHeader } from '@/components/tools/ToolHeader';
+import { CATEGORIES } from '@/utils/tools/categories';
 
 /**
  * The canonical structure of a tool page. Renders breadcrumbs → header →
@@ -20,6 +21,7 @@ export const ToolLayout = (props: {
     <Breadcrumbs
       crumbs={[
         { label: 'Home', href: '/' },
+        { label: CATEGORIES[props.tool.category].label, href: `/category/${props.tool.category}` },
         { label: props.tool.title },
       ]}
     />

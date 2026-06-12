@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { ALL_CATEGORIES } from '@/utils/tools/categories';
 import { ALL_TOOLS } from '@/utils/tools/registry';
 import { getSiteUrl } from '@/utils/site';
 
@@ -19,6 +20,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
   ];
+
+  for (const category of ALL_CATEGORIES) {
+    entries.push({
+      url: `${baseUrl}/category/${category.slug}`,
+      lastModified: now,
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    });
+  }
 
   for (const tool of ALL_TOOLS) {
     entries.push({

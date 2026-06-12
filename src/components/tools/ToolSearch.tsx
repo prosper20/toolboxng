@@ -49,7 +49,7 @@ export const ToolSearch = () => {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search for a tool"
             autoComplete="off"
-            className="w-full rounded-full border border-line bg-surface py-3.5 pl-12 pr-5 text-[15px] text-ink shadow-soft transition-all placeholder:text-ink-4 focus:border-brand focus:bg-surface focus:outline-none focus:ring-4 focus:ring-brand/15"
+            className="w-full rounded-full border border-line bg-surface py-3.5 pl-12 pr-5 text-[15px] text-ink shadow-soft transition-all placeholder:text-ink-4 focus:border-brand focus:bg-surface focus:outline-none"
           />
         </div>
       </form>
