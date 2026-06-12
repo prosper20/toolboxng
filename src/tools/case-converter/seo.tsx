@@ -4,7 +4,7 @@
 export const SeoContent = () => (
   <>
     <p>
-      A case converter instantly rewrites your text in a different letter case —
+      A case converter instantly rewrites your text in a different letter case -
       no retyping, no holding Shift. Paste a sentence and switch between{' '}
       <strong>UPPERCASE</strong>, <strong>lowercase</strong>,{' '}
       <strong>Title Case</strong>, <strong>Sentence case</strong>, and developer
@@ -15,18 +15,18 @@ export const SeoContent = () => (
     <h3>When you'd use each case</h3>
     <ul>
       <li>
-        <strong>Title Case</strong> — headlines, article titles, and headings.
+        <strong>Title Case</strong> - headlines, article titles, and headings.
       </li>
       <li>
-        <strong>Sentence case</strong> — fixing text that was typed in all caps by
+        <strong>Sentence case</strong> - fixing text that was typed in all caps by
         mistake.
       </li>
       <li>
-        <strong>UPPERCASE / lowercase</strong> — emphasis, or normalising data
+        <strong>UPPERCASE / lowercase</strong> - emphasis, or normalising data
         before comparison.
       </li>
       <li>
-        <strong>camelCase / snake_case / kebab-case</strong> — variable names,
+        <strong>camelCase / snake_case / kebab-case</strong> - variable names,
         database columns, file names, and URL slugs.
       </li>
     </ul>
@@ -42,7 +42,7 @@ export const SeoContent = () => (
     </p>
 
     <p>
-      All conversion runs in your browser — nothing is uploaded. Want to check the
+      All conversion runs in your browser - nothing is uploaded. Want to check the
       length of your text afterwards? Use the{' '}
       <a href="/tool/word-counter">Word &amp; Character Counter</a>.
     </p>

@@ -8,11 +8,28 @@ import { Container } from '@/components/layout/Container';
 import { ToolLayout } from '@/components/tools/ToolLayout';
 import { ToolSEOContent } from '@/components/tools/ToolSEOContent';
 import { SeoContent as AgeCalculatorSeo } from '@/tools/age-calculator/seo';
+import { SeoContent as Base64Seo } from '@/tools/base64-encode-decode/seo';
+import { SeoContent as BmiSeo } from '@/tools/bmi-calculator/seo';
 import { SeoContent as CaseConverterSeo } from '@/tools/case-converter/seo';
 import { SeoContent as ClickToCallSeo } from '@/tools/click-to-call-link-generator/seo';
+import { SeoContent as DiscountSeo } from '@/tools/discount-calculator/seo';
+import { SeoContent as HashGeneratorSeo } from '@/tools/hash-generator/seo';
+import { SeoContent as HexToRgbSeo } from '@/tools/hex-to-rgb-converter/seo';
+import { SeoContent as JsonFormatterSeo } from '@/tools/json-formatter/seo';
+import { SeoContent as LoanSeo } from '@/tools/loan-calculator/seo';
+import { SeoContent as LoremIpsumSeo } from '@/tools/lorem-ipsum-generator/seo';
+import { SeoContent as NairaToWordsSeo } from '@/tools/naira-to-words/seo';
+import { SeoContent as NigerianPhoneSeo } from '@/tools/nigerian-phone-number-formatter/seo';
+import { SeoContent as PasswordSeo } from '@/tools/password-generator/seo';
 import { SeoContent as PercentageCalculatorSeo } from '@/tools/percentage-calculator/seo';
 import { SeoContent as QrCodeSeo } from '@/tools/qr-code-generator/seo';
+import { SeoContent as TextToSlugSeo } from '@/tools/text-to-slug/seo';
+import { SeoContent as UnixTimestampSeo } from '@/tools/unix-timestamp-converter/seo';
+import { SeoContent as UrlEncoderSeo } from '@/tools/url-encoder-decoder/seo';
+import { SeoContent as UtmSeo } from '@/tools/utm-link-builder/seo';
+import { SeoContent as UuidSeo } from '@/tools/uuid-generator/seo';
 import { SeoContent as VatCalculatorSeo } from '@/tools/vat-calculator/seo';
+import { SeoContent as VcardQrSeo } from '@/tools/vcard-qr-code-generator/seo';
 import { SeoContent as WhatsAppSeo } from '@/tools/whatsapp-link-generator/seo';
 import { SeoContent as WhatsAppQrSeo } from '@/tools/whatsapp-qr-code-generator/seo';
 import { SeoContent as WordCounterSeo } from '@/tools/word-counter/seo';
@@ -50,6 +67,35 @@ const toolComponents: Record<string, ComponentType> = {
     import('@/tools/percentage-calculator/Tool').then((m) => m.PercentageCalculator),
   ),
   'vat-calculator': dynamic(() => import('@/tools/vat-calculator/Tool').then((m) => m.VatCalculator)),
+  'json-formatter': dynamic(() => import('@/tools/json-formatter/Tool').then((m) => m.JsonFormatter)),
+  'base64-encode-decode': dynamic(() =>
+    import('@/tools/base64-encode-decode/Tool').then((m) => m.Base64EncodeDecode),
+  ),
+  'url-encoder-decoder': dynamic(() =>
+    import('@/tools/url-encoder-decoder/Tool').then((m) => m.UrlEncoderDecoder),
+  ),
+  'uuid-generator': dynamic(() => import('@/tools/uuid-generator/Tool').then((m) => m.UuidGenerator)),
+  'hash-generator': dynamic(() => import('@/tools/hash-generator/Tool').then((m) => m.HashGenerator)),
+  'unix-timestamp-converter': dynamic(() =>
+    import('@/tools/unix-timestamp-converter/Tool').then((m) => m.UnixTimestampConverter),
+  ),
+  'password-generator': dynamic(() => import('@/tools/password-generator/Tool').then((m) => m.PasswordGenerator)),
+  'loan-calculator': dynamic(() => import('@/tools/loan-calculator/Tool').then((m) => m.LoanCalculator)),
+  'nigerian-phone-number-formatter': dynamic(() =>
+    import('@/tools/nigerian-phone-number-formatter/Tool').then((m) => m.NigerianPhoneNumberFormatter),
+  ),
+  'naira-to-words': dynamic(() => import('@/tools/naira-to-words/Tool').then((m) => m.NairaToWords)),
+  'vcard-qr-code-generator': dynamic(() =>
+    import('@/tools/vcard-qr-code-generator/Tool').then((m) => m.VcardQrCodeGenerator),
+  ),
+  'utm-link-builder': dynamic(() => import('@/tools/utm-link-builder/Tool').then((m) => m.UtmLinkBuilder)),
+  'bmi-calculator': dynamic(() => import('@/tools/bmi-calculator/Tool').then((m) => m.BmiCalculator)),
+  'discount-calculator': dynamic(() => import('@/tools/discount-calculator/Tool').then((m) => m.DiscountCalculator)),
+  'lorem-ipsum-generator': dynamic(() =>
+    import('@/tools/lorem-ipsum-generator/Tool').then((m) => m.LoremIpsumGenerator),
+  ),
+  'text-to-slug': dynamic(() => import('@/tools/text-to-slug/Tool').then((m) => m.TextToSlug)),
+  'hex-to-rgb-converter': dynamic(() => import('@/tools/hex-to-rgb-converter/Tool').then((m) => m.HexToRgbConverter)),
 };
 
 /**
@@ -66,6 +112,23 @@ const toolSeoContent: Record<string, ComponentType> = {
   'age-calculator': AgeCalculatorSeo,
   'percentage-calculator': PercentageCalculatorSeo,
   'vat-calculator': VatCalculatorSeo,
+  'json-formatter': JsonFormatterSeo,
+  'base64-encode-decode': Base64Seo,
+  'url-encoder-decoder': UrlEncoderSeo,
+  'uuid-generator': UuidSeo,
+  'hash-generator': HashGeneratorSeo,
+  'unix-timestamp-converter': UnixTimestampSeo,
+  'password-generator': PasswordSeo,
+  'loan-calculator': LoanSeo,
+  'nigerian-phone-number-formatter': NigerianPhoneSeo,
+  'naira-to-words': NairaToWordsSeo,
+  'vcard-qr-code-generator': VcardQrSeo,
+  'utm-link-builder': UtmSeo,
+  'bmi-calculator': BmiSeo,
+  'discount-calculator': DiscountSeo,
+  'lorem-ipsum-generator': LoremIpsumSeo,
+  'text-to-slug': TextToSlugSeo,
+  'hex-to-rgb-converter': HexToRgbSeo,
 };
 
 export const dynamicParams = false;

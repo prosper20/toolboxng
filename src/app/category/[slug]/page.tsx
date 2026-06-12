@@ -55,7 +55,7 @@ export default async function CategoryPage(props: { params: Promise<{ slug: stri
         <h1 className="mt-3 text-[32px] font-semibold tracking-tight text-ink">{category.label} tools</h1>
         <p className="mt-2 text-[15px] text-ink-3">{category.description}</p>
       </header>
-      <ToolGrid tools={tools} emptyMessage="No tools in this category yet — check back soon." />
+      <ToolGrid tools={tools} emptyMessage="No tools in this category yet - check back soon." />
     </Container>
   );
 }

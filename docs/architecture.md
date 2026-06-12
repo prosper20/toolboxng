@@ -33,7 +33,7 @@ src/
       Analytics.tsx                  # GA4 + Clarity scripts, env-gated
       SentryGate.tsx                 # `isSentryEnabled()` helper
   tools/
-    whatsapp-link-generator/         # one folder per tool — see ./adding-a-tool.md
+    whatsapp-link-generator/         # one folder per tool - see ./adding-a-tool.md
   utils/
     tools/
       types.ts                       # ToolConfig, Category, FaqItem, CategorySlug
@@ -59,11 +59,11 @@ All design tokens live in `src/styles/global.css` inside a `@theme` block. Tailw
 | `--color-page` | `#fbfbfd` | Body background, header (with backdrop blur) |
 | `--color-surface` | `#ffffff` | Cards, inputs |
 | `--color-surface-2` | `#f5f5f7` | Read-only fields, footer tint, hover surfaces |
-| `--color-ink` | `#0f172a` | Primary text — deep navy |
+| `--color-ink` | `#0f172a` | Primary text - deep navy |
 | `--color-ink-2` | `#334155` | Long-form prose body |
 | `--color-ink-3` | `#64748b` | Secondary text, captions |
 | `--color-ink-4` | `#94a3b8` | Tertiary text, placeholders, icons |
-| `--color-line` | `rgba(15, 23, 42, 0.07)` | Default border — near-invisible |
+| `--color-line` | `rgba(15, 23, 42, 0.07)` | Default border - near-invisible |
 | `--color-line-strong` | `rgba(15, 23, 42, 0.12)` | Hover border |
 | `--color-brand` | `#22c55e` | Emerald accent |
 | `--color-brand-strong` | `#16a34a` | Primary CTA hover, links in prose |
@@ -78,7 +78,7 @@ Use the generated Tailwind classes: `bg-page`, `bg-surface`, `text-ink`, `text-i
 
 The catalogue of tools lives in **two** related but separate places:
 
-### Metadata — `src/utils/tools/registry.ts`
+### Metadata - `src/utils/tools/registry.ts`
 
 ```ts
 export const TOOLS: Record<string, ToolConfig> = {
@@ -97,7 +97,7 @@ Pure serializable data. Imported by:
 - `src/app/page.tsx` (featured, recent, categories)
 - `src/components/tools/ToolSearch.tsx` (homepage search)
 
-### Component map — inside `src/app/tool/[slug]/page.tsx`
+### Component map - inside `src/app/tool/[slug]/page.tsx`
 
 ```ts
 const toolComponents: Record<string, ComponentType> = {
@@ -112,9 +112,9 @@ This is where the actual React components live. **Kept separate** from the regis
 - The metadata registry stays serializable and lightweight
 - Sitemap and OG routes don't drag every tool component into their bundle
 - Each tool gets its own code-split chunk via `next/dynamic`
-- `next/dynamic` requires statically-analyzable `import('...')` calls — keeping the map literal in the route file gives the bundler exactly that
+- `next/dynamic` requires statically-analyzable `import('...')` calls - keeping the map literal in the route file gives the bundler exactly that
 
-The tradeoff is two touchpoints when adding a tool (the config in the registry, the component in the map) instead of one. That's intentional — see [adding-a-tool.md](./adding-a-tool.md).
+The tradeoff is two touchpoints when adding a tool (the config in the registry, the component in the map) instead of one. That's intentional - see [adding-a-tool.md](./adding-a-tool.md).
 
 ## Static generation
 
@@ -130,17 +130,17 @@ The homepage, `/robots.txt`, `/sitemap.xml`, and `/_not-found` are also fully st
 
 For each tool, `src/app/tool/[slug]/page.tsx` does three things:
 
-1. **`generateMetadata`** calls `buildToolMetadata(tool)` to produce a Next.js `Metadata` object — title, description, keywords, OG, Twitter, canonical, `metadataBase`.
+1. **`generateMetadata`** calls `buildToolMetadata(tool)` to produce a Next.js `Metadata` object - title, description, keywords, OG, Twitter, canonical, `metadataBase`.
 
 2. **JSON-LD scripts** are emitted inline:
    - `buildSoftwareApplicationJsonLd(tool)` → always
    - `buildFaqJsonLd(tool.faq)` → only when `faq` is set
 
-3. **Dynamic OG image** lives at `src/app/tool/[slug]/opengraph-image.tsx`. Next.js automatically registers this as `/<route>/opengraph-image` and references it in OG tags. The image renders via `ImageResponse` (Satori) — Apple-Support-style off-white card with deep navy headline and emerald category pill.
+3. **Dynamic OG image** lives at `src/app/tool/[slug]/opengraph-image.tsx`. Next.js automatically registers this as `/<route>/opengraph-image` and references it in OG tags. The image renders via `ImageResponse` (Satori) - Apple-Support-style off-white card with deep navy headline and emerald category pill.
 
 ### Sitemap
 
-`src/app/sitemap.ts` iterates `ALL_TOOLS` and emits one entry per tool plus the homepage. Featured tools get `priority: 0.8`, others `0.6`. `lastModified` comes from each tool's `addedDate` — no manual sitemap edits when adding a tool.
+`src/app/sitemap.ts` iterates `ALL_TOOLS` and emits one entry per tool plus the homepage. Featured tools get `priority: 0.8`, others `0.6`. `lastModified` comes from each tool's `addedDate` - no manual sitemap edits when adding a tool.
 
 ### Robots
 
@@ -154,7 +154,7 @@ Allows everything. No `/dashboard` or other private routes to exclude (the site 
 'tool_viewed' | 'tool_used' | 'copy_clicked' | 'share_clicked' | 'search_submitted'
 ```
 
-The function checks `window.gtag?` and `window.clarity?` — both no-op if the corresponding analytics script wasn't loaded.
+The function checks `window.gtag?` and `window.clarity?` - both no-op if the corresponding analytics script wasn't loaded.
 
 ### No `useEffect` for tracking
 
@@ -213,7 +213,7 @@ CSS Grid: `lg:grid-cols-[160px_minmax(0,1fr)_160px] lg:gap-8`. Below `lg:`, the 
 `src/proxy.ts` runs Arcjet bot detection. The middleware:
 
 - Reads `process.env.ARCJET_KEY` directly (not `Env`) to avoid bloating the middleware bundle.
-- Skips Arcjet entirely when the key is unset — no calls, no overhead.
+- Skips Arcjet entirely when the key is unset - no calls, no overhead.
 - Allows search engines, preview crawlers, and uptime monitors (Arcjet's `CATEGORY:SEARCH_ENGINE`, `CATEGORY:PREVIEW`, `CATEGORY:MONITOR`).
 
 ## What's intentionally NOT here

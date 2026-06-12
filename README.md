@@ -6,12 +6,12 @@ Live: **[toolboxng.site](https://toolboxng.site)**
 
 ## Stack
 
-- **Next.js 16** (App Router) — SSG-first, dynamic OG images
+- **Next.js 16** (App Router) - SSG-first, dynamic OG images
 - **React 19** with the React Compiler
 - **TypeScript** (strict, `noUncheckedIndexedAccess`, no `any`)
 - **Tailwind CSS v4** with an Apple-Support-inspired design system on emerald + deep navy
 - **t3-env + Zod** for env validation
-- **Arcjet** for bot protection · **Sentry** for errors · **GA4 + Microsoft Clarity + AdSense** — all optional and env-gated
+- **Arcjet** for bot protection · **Sentry** for errors · **GA4 + Microsoft Clarity + AdSense** - all optional and env-gated
 - **Ultracite + Oxlint** for linting · **Knip** for unused-deps detection
 
 ## Quick start
@@ -28,9 +28,9 @@ Node.js 24+ required.
 | Topic | Read |
 |---|---|
 | Install, dev, build, deploy | [docs/getting-started.md](./docs/getting-started.md) |
-| Environment variables — full reference | [docs/environment-variables.md](./docs/environment-variables.md) |
-| Adding a new tool — 3-step workflow | [docs/adding-a-tool.md](./docs/adding-a-tool.md) |
-| Architecture — registry, routing, SEO, ads, design tokens | [docs/architecture.md](./docs/architecture.md) |
+| Environment variables - full reference | [docs/environment-variables.md](./docs/environment-variables.md) |
+| Adding a new tool - 3-step workflow | [docs/adding-a-tool.md](./docs/adding-a-tool.md) |
+| Architecture - registry, routing, SEO, ads, design tokens | [docs/architecture.md](./docs/architecture.md) |
 
 For day-to-day codebase conventions (linting rules, JSX patterns, JSDoc style, etc.) see [AGENTS.md](./AGENTS.md).
 

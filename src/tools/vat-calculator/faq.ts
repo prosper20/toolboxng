@@ -7,7 +7,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'How do I add VAT to a price?',
-    a: 'Choose "Add VAT", enter the amount before tax and the rate. At 7.5%, ₦10,000 becomes ₦10,750 — that is ₦750 of VAT on top.',
+    a: 'Choose "Add VAT", enter the amount before tax and the rate. At 7.5%, ₦10,000 becomes ₦10,750 - that is ₦750 of VAT on top.',
   },
   {
     q: 'How do I remove VAT from a total?',
@@ -19,7 +19,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'Can I use it for other countries?',
-    a: 'Yes. Just change the rate — for example 20% for the UK or 15% for South Africa. The maths works for any VAT or sales-tax percentage.',
+    a: 'Yes. Just change the rate - for example 20% for the UK or 15% for South Africa. The maths works for any VAT or sales-tax percentage.',
   },
   {
     q: 'Are my numbers stored?',

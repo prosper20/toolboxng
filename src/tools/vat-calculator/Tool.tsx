@@ -119,7 +119,7 @@ export const VatCalculator = () => {
             <div key={r.label} className="flex items-center justify-between py-3">
               <span className="text-[14px] text-ink-4">{r.label}</span>
               <span className={`tabular-nums ${r.strong ? 'text-[18px] font-semibold text-ink' : 'text-[15px] text-ink'}`}>
-                {r.value === null ? '—' : money(r.value)}
+                {r.value === null ? '-' : money(r.value)}
               </span>
             </div>
           ))}

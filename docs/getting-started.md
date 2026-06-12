@@ -38,7 +38,7 @@ These run in CI and via `lefthook` pre-commit hooks. Run them locally before pus
 ```bash
 npm run check:types    # tsc --noEmit
 npm run lint           # ultracite (oxlint + ts checks)
-npm run check:deps     # knip — unused files/deps
+npm run check:deps     # knip - unused files/deps
 ```
 
 There are no tests in v1. The static checks plus the production build together catch all the regressions a small utility-site needs.
@@ -63,7 +63,7 @@ ToolboxNG is a fully static Next.js site, deployable to any Next.js-compatible h
 
 1. Push to a Git repo.
 2. Import the repo on your host (Vercel/Netlify/Cloudflare/etc.).
-3. Set the environment variables — see [environment-variables.md](./environment-variables.md).
+3. Set the environment variables - see [environment-variables.md](./environment-variables.md).
 4. Build command: `npm run build`. Output: handled by the host automatically.
 5. After the first deploy, submit `https://<your-domain>/sitemap.xml` to Google Search Console.
 

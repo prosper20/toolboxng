@@ -7,7 +7,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'Do the QR codes expire?',
-    a: 'No. These are static QR codes — the link or text is encoded directly into the pattern, so they never expire and do not depend on our servers staying online.',
+    a: 'No. These are static QR codes - the link or text is encoded directly into the pattern, so they never expire and do not depend on our servers staying online.',
   },
   {
     q: 'What is the difference between PNG and SVG?',
@@ -15,7 +15,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'What does error correction do?',
-    a: 'Error correction adds redundancy so a code still scans when part of it is damaged, dirty, or covered. Higher levels (Q or H) are more robust but hold less data — handy for printed codes or codes with a logo on top.',
+    a: 'Error correction adds redundancy so a code still scans when part of it is damaged, dirty, or covered. Higher levels (Q or H) are more robust but hold less data - handy for printed codes or codes with a logo on top.',
   },
   {
     q: 'Can I make a QR code for Wi-Fi or a phone number?',

@@ -5,8 +5,8 @@
 export const SeoContent = () => (
   <>
     <p>
-      A WhatsApp link generator turns a phone number — plus an optional opening
-      message — into a clickable <strong>wa.me</strong> URL. When someone taps
+      A WhatsApp link generator turns a phone number - plus an optional opening
+      message - into a clickable <strong>wa.me</strong> URL. When someone taps
       the link on any device, WhatsApp opens with a draft chat ready to send. No
       one has to save the number first.
     </p>
@@ -14,19 +14,19 @@ export const SeoContent = () => (
     <h3>When you'd use a WhatsApp click-to-chat link</h3>
     <ul>
       <li>
-        <strong>Customer support</strong> — drop the link on your contact page so
+        <strong>Customer support</strong> - drop the link on your contact page so
         visitors can reach you with one tap.
       </li>
       <li>
-        <strong>Lead capture</strong> — paste the link in a paid ad or social
+        <strong>Lead capture</strong> - paste the link in a paid ad or social
         post so prospects can DM you directly.
       </li>
       <li>
-        <strong>Order updates</strong> — share the link in an order confirmation
+        <strong>Order updates</strong> - share the link in an order confirmation
         email so buyers can quickly ask follow-up questions.
       </li>
       <li>
-        <strong>Personal sharing</strong> — generate a short link for a friend
+        <strong>Personal sharing</strong> - generate a short link for a friend
         whose number you don't want to expose publicly.
       </li>
     </ul>
@@ -49,7 +49,7 @@ export const SeoContent = () => (
 
     <p>
       Everything runs in your browser. We never see your phone number or
-      message — the entire link is built client-side.
+      message - the entire link is built client-side.
     </p>
   </>
 );

@@ -10,7 +10,7 @@ import '@/styles/global.css';
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: `${SITE.name} — ${SITE.tagline}`,
+    default: `${SITE.name} - ${SITE.tagline}`,
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: SITE.name,
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: `${SITE.name} - ${SITE.tagline}`,
     description: SITE.description,
     url: getSiteUrl(),
   },
   twitter: {
     card: 'summary_large_image',
     site: SITE.twitterHandle,
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: `${SITE.name} - ${SITE.tagline}`,
     description: SITE.description,
   },
   icons: [
@@ -52,6 +52,7 @@ export default function RootLayout(props: { children: React.ReactNode }) {
         {clarityId ? <link rel="preconnect" href="https://www.clarity.ms" /> : null}
         {adsenseClient ? <link rel="preconnect" href="https://pagead2.googlesyndication.com" /> : null}
         {adsenseClient ? <meta name="google-adsense-account" content={adsenseClient} /> : null}
+        <meta name="apple-mobile-web-app-title" content="ToolBoxng" />
       </head>
       <body className="flex min-h-screen flex-col bg-page text-ink antialiased">
         <Analytics />

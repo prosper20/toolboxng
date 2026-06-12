@@ -6,7 +6,7 @@ import type { FaqItem } from '@/utils/tools/types';
 export const faq: FaqItem[] = [
   {
     q: 'What is a WhatsApp click-to-chat link?',
-    a: 'A wa.me URL that opens WhatsApp on the recipient\'s device and pre-fills your phone number — and optionally a starter message — so they can begin a chat with one tap.',
+    a: 'A wa.me URL that opens WhatsApp on the recipient\'s device and pre-fills your phone number - and optionally a starter message - so they can begin a chat with one tap.',
   },
   {
     q: 'Do I need to save the contact first?',
@@ -18,7 +18,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'Is there a character limit on the prefilled message?',
-    a: 'WhatsApp\'s documented limit is roughly 1,000 characters in the URL. Keep messages short — a single sentence usually works best.',
+    a: 'WhatsApp\'s documented limit is roughly 1,000 characters in the URL. Keep messages short - a single sentence usually works best.',
   },
   {
     q: 'Will this work on iPhone and Android?',

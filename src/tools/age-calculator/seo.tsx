@@ -5,7 +5,7 @@ export const SeoContent = () => (
   <>
     <p>
       An age calculator works out exactly how old you are from your date of
-      birth — in <strong>years, months, and days</strong> — and counts down to
+      birth - in <strong>years, months, and days</strong> - and counts down to
       your next birthday. Just pick a date and the result appears instantly. It's
       handy for forms that ask for an exact age, eligibility checks, milestone
       planning, or simply settling "how old am I in days?".
@@ -14,15 +14,15 @@ export const SeoContent = () => (
     <h3>What the calculator shows</h3>
     <ul>
       <li>
-        <strong>Exact age</strong> — your age broken down into completed years,
+        <strong>Exact age</strong> - your age broken down into completed years,
         months, and days.
       </li>
       <li>
-        <strong>Days lived</strong> — the total number of days since you were
+        <strong>Days lived</strong> - the total number of days since you were
         born.
       </li>
       <li>
-        <strong>Next birthday</strong> — how many days remain until your next
+        <strong>Next birthday</strong> - how many days remain until your next
         birthday.
       </li>
     </ul>
@@ -33,7 +33,7 @@ export const SeoContent = () => (
       of different lengths and leap years, so the day and month counts are
       accurate rather than rough averages. If the day-of-month hasn't been reached
       yet this month, it borrows the correct number of days from the previous
-      month — the same way you'd count an age by hand.
+      month - the same way you'd count an age by hand.
     </p>
 
     <h3>Common uses</h3>

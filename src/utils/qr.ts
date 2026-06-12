@@ -2,8 +2,8 @@ import QRCode from 'qrcode';
 
 /**
  * Shared QR-code helpers used by the QR tools (WhatsApp QR, generic QR, future
- * vCard QR). Encoding runs entirely client-side via the `qrcode` library — no
- * network calls — so the encoded data never leaves the browser.
+ * vCard QR). Encoding runs entirely client-side via the `qrcode` library - no
+ * network calls - so the encoded data never leaves the browser.
  */
 
 /** QR error-correction level. Higher levels survive more damage but pack less data. */

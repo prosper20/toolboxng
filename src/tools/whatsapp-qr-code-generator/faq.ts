@@ -3,7 +3,7 @@ import type { FaqItem } from '@/utils/tools/types';
 export const faq: FaqItem[] = [
   {
     q: 'What is a WhatsApp QR code?',
-    a: 'A scannable code that encodes a wa.me chat link. When someone scans it with their phone camera, WhatsApp opens a chat with your number — and an optional prefilled message — without them having to save your contact first.',
+    a: 'A scannable code that encodes a wa.me chat link. When someone scans it with their phone camera, WhatsApp opens a chat with your number - and an optional prefilled message - without them having to save your contact first.',
   },
   {
     q: 'Is this different from the QR code inside the WhatsApp app?',
@@ -19,7 +19,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'Should I download PNG or SVG for printing?',
-    a: 'Use SVG for anything printed larger than a flyer — it stays sharp at any size. PNG is fine for screens, social posts, and small prints.',
+    a: 'Use SVG for anything printed larger than a flyer - it stays sharp at any size. PNG is fine for screens, social posts, and small prints.',
   },
   {
     q: 'Will my number or message be stored anywhere?',
