@@ -51,6 +51,7 @@ export default function RootLayout(props: { children: React.ReactNode }) {
         {gaId ? <link rel="preconnect" href="https://www.googletagmanager.com" /> : null}
         {clarityId ? <link rel="preconnect" href="https://www.clarity.ms" /> : null}
         {adsenseClient ? <link rel="preconnect" href="https://pagead2.googlesyndication.com" /> : null}
+        {adsenseClient ? <meta name="google-adsense-account" content={adsenseClient} /> : null}
       </head>
       <body className="flex min-h-screen flex-col bg-page text-ink antialiased">
         <Analytics />

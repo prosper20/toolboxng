@@ -10,7 +10,7 @@ export const Env = createEnv({
     NEXT_PUBLIC_SITE_URL: z.string().optional(),
     NEXT_PUBLIC_GA_ID: z.string().optional(),
     NEXT_PUBLIC_CLARITY_ID: z.string().optional(),
-    NEXT_PUBLIC_ADSENSE_CLIENT: z.string().optional(),
+    NEXT_PUBLIC_ADSENSE_CLIENT: z.string().startsWith('ca-pub-').optional(),
     NEXT_PUBLIC_SENTRY_ENABLED: z.enum(['true', 'false']).optional(),
     NEXT_PUBLIC_SENTRY_DSN: z.string().optional(),
   },
