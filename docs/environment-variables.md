@@ -1,10 +1,10 @@
 # Environment variables
 
-Every variable is **optional**. ToolboxNG builds and runs with none of them set — features just disable themselves gracefully.
+Every variable is **optional**. ToolboxNG builds and runs with none of them set - features just disable themselves gracefully.
 
-All public vars are validated in `src/libs/Env.ts` via `@t3-oss/env-nextjs`. Never read `process.env` directly inside `src/` — import `Env` from `@/libs/Env` instead. The two exceptions (where importing Env would bloat the middleware bundle or be circular) are `src/proxy.ts`, `src/instrumentation.ts`, and `src/instrumentation-client.ts`.
+All public vars are validated in `src/libs/Env.ts` via `@t3-oss/env-nextjs`. Never read `process.env` directly inside `src/` - import `Env` from `@/libs/Env` instead. The two exceptions (where importing Env would bloat the middleware bundle or be circular) are `src/proxy.ts`, `src/instrumentation.ts`, and `src/instrumentation-client.ts`.
 
-## Public — exposed to the browser
+## Public - exposed to the browser
 
 These are prefixed `NEXT_PUBLIC_` and inlined into the client bundle at build time.
 
@@ -66,7 +66,7 @@ Sentry DSN. Only consumed when `NEXT_PUBLIC_SENTRY_ENABLED=true`.
 |---|
 | `https://abc123@oXXXX.ingest.sentry.io/XXXX` |
 
-## Server-only — never exposed to the browser
+## Server-only - never exposed to the browser
 
 ### `ARCJET_KEY`
 
@@ -106,7 +106,7 @@ Auto-set by GitHub Actions. Silences Sentry source-map upload logs in CI.
 
 ## Recommended values
 
-### `.env.local` (dev — gitignored)
+### `.env.local` (dev - gitignored)
 
 Usually empty. Optionally:
 

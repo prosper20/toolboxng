@@ -4,7 +4,7 @@
 export const SeoContent = () => (
   <>
     <p>
-      A VAT calculator works out Value Added Tax on a price — either{' '}
+      A VAT calculator works out Value Added Tax on a price - either{' '}
       <strong>adding VAT</strong> to a net amount or{' '}
       <strong>removing VAT</strong> from a gross amount to find the original
       price. It defaults to <strong>Nigeria's 7.5% standard rate</strong> but
@@ -15,12 +15,12 @@ export const SeoContent = () => (
     <h3>Add VAT vs remove VAT</h3>
     <ul>
       <li>
-        <strong>Add VAT</strong> — you have a price before tax and want the final
+        <strong>Add VAT</strong> - you have a price before tax and want the final
         amount a customer pays. The calculator shows the net, the VAT, and the
         gross total.
       </li>
       <li>
-        <strong>Remove VAT</strong> — you have a VAT-inclusive total (say, off a
+        <strong>Remove VAT</strong> - you have a VAT-inclusive total (say, off a
         receipt) and want to know the tax portion and the original net price.
       </li>
     </ul>
@@ -30,7 +30,7 @@ export const SeoContent = () => (
       To add VAT, multiply the net amount by the rate: at 7.5%, ₦10,000 × 0.075 =
       ₦750 VAT, giving a gross of ₦10,750. To remove VAT, divide the gross by
       (1 + rate): ₦10,750 ÷ 1.075 = ₦10,000 net, so the VAT was ₦750. Removing VAT
-      is <em>not</em> the same as subtracting 7.5% from the gross — a common
+      is <em>not</em> the same as subtracting 7.5% from the gross - a common
       mistake this calculator avoids.
     </p>
 

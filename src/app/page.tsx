@@ -96,7 +96,7 @@ export default function HomePage() {
         <ToolSEOContent title={`What is ${SITE.name}?`}>
           <p>
             {SITE.name} is a free collection of focused online tools you can use without an
-            account, a sign-up form, or a subscription. Every tool runs in your browser — your
+            account, a sign-up form, or a subscription. Every tool runs in your browser - your
             data never leaves your device.
           </p>
           <p>

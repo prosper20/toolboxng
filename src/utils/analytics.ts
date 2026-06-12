@@ -1,5 +1,5 @@
 /**
- * Known analytics event names. Keep this list short and intentional — adding a
+ * Known analytics event names. Keep this list short and intentional - adding a
  * new name here is the only place to declare a new tracked event.
  */
 export type AnalyticsEvent =

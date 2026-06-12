@@ -12,7 +12,7 @@ export function generateStaticParams() {
 }
 
 /**
- * Dynamic Open Graph image per tool — a 1200x630 card with the tool title,
+ * Dynamic Open Graph image per tool - a 1200x630 card with the tool title,
  * description, and category label rendered in the ToolboxNG brand palette
  * (off-white surface, deep navy ink, emerald accent).
  */

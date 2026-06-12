@@ -3,7 +3,7 @@ import type { NextRequest } from 'next/server';
 import { NextResponse } from 'next/server';
 import arcjet from '@/libs/Arcjet';
 
-// Bot detection — allow search engines, preview crawlers, and uptime monitors.
+// Bot detection - allow search engines, preview crawlers, and uptime monitors.
 const aj = arcjet.withRule(
   detectBot({
     mode: 'LIVE',

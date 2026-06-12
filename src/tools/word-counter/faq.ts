@@ -19,7 +19,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'Is there a limit on how much text I can paste?',
-    a: 'No practical limit — paste an entire essay or article. Everything is counted instantly in your browser.',
+    a: 'No practical limit - paste an entire essay or article. Everything is counted instantly in your browser.',
   },
   {
     q: 'Is my text saved or sent anywhere?',

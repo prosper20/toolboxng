@@ -11,7 +11,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'Do tel: and sms: links work on every phone?',
-    a: 'Yes, tel: links work universally on iOS and Android. sms: links also work everywhere, though a few older devices ignore the prefilled body — the number still fills in correctly.',
+    a: 'Yes, tel: links work universally on iOS and Android. sms: links also work everywhere, though a few older devices ignore the prefilled body - the number still fills in correctly.',
   },
   {
     q: 'What happens when I click the link on a computer?',

@@ -7,7 +7,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'What is camelCase, snake_case, and kebab-case?',
-    a: 'They are naming styles used in code. camelCase joins words with capitals after the first (userName), snake_case uses underscores (user_name), and kebab-case uses hyphens (user-name) — handy for variables, database fields, and URL slugs.',
+    a: 'They are naming styles used in code. camelCase joins words with capitals after the first (userName), snake_case uses underscores (user_name), and kebab-case uses hyphens (user-name) - handy for variables, database fields, and URL slugs.',
   },
   {
     q: 'Can I convert text that is in ALL CAPS back to normal?',

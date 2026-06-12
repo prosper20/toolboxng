@@ -16,11 +16,11 @@ A tool folder looks like this:
 
 ```
 src/tools/<slug>/
-  Tool.tsx          # required — the interactive widget
-  index.ts          # required — exports the ToolConfig
-  seo.tsx           # optional — long-form SEO body
-  faq.ts            # optional — FAQ items
-  countries.ts      # optional — tool-local helpers
+  Tool.tsx          # required - the interactive widget
+  index.ts          # required - exports the ToolConfig
+  seo.tsx           # optional - long-form SEO body
+  faq.ts            # optional - FAQ items
+  countries.ts      # optional - tool-local helpers
 ```
 
 Slug rules:
@@ -76,9 +76,9 @@ export const WordCounter = () => {
 Rules from `AGENTS.md` to follow:
 - **Named export** only (no `export default`). The dynamic-import map handles the wrapping.
 - `'use client'` directive on the file.
-- No `useEffect`, `useMemo`, or `useCallback` — the React Compiler handles memoization.
+- No `useEffect`, `useMemo`, or `useCallback` - the React Compiler handles memoization.
 - Single `props` param with inline type, accessed as `props.foo` (never destructured).
-- Tailwind utility classes using the design tokens — see [architecture.md](./architecture.md#design-tokens).
+- Tailwind utility classes using the design tokens - see [architecture.md](./architecture.md#design-tokens).
 - Fire `trackEvent` from `onClick` handlers for `tool_used`, `copy_clicked`, `share_clicked` events.
 
 ### `faq.ts` (optional)
@@ -113,7 +113,7 @@ export const SeoContent = () => (
 );
 ```
 
-The wrapping `<ToolSEOContent>` component handles the heading and prose typography — your component only returns the inner content.
+The wrapping `<ToolSEOContent>` component handles the heading and prose typography - your component only returns the inner content.
 
 ### `index.ts`
 
@@ -127,7 +127,7 @@ export const wordCounter: ToolConfig = {
   description: 'Count words, characters, and reading time in plain text.',
   category: 'productivity',
   tags: ['count', 'words', 'characters', 'reading time'],
-  addedDate: '2026-07-01',         // ISO date — drives Recently Added sort
+  addedDate: '2026-07-01',         // ISO date - drives Recently Added sort
   featured: false,                  // set true to surface on the homepage
   keywords: ['word count', 'character count'],
   icon: '📝',                       // emoji or single character
@@ -191,7 +191,7 @@ Once those three steps are done, the new tool automatically gets:
 - A dynamic Open Graph image at `/tool/<slug>/opengraph-image`
 - `SoftwareApplication` (or `WebApplication`) JSON-LD
 - `FAQPage` JSON-LD when `faq` is set
-- A sitemap entry — driven by `ALL_TOOLS`, no manual sitemap edit needed
+- A sitemap entry - driven by `ALL_TOOLS`, no manual sitemap edit needed
 - Inclusion in homepage search results (live, fuzzy match across title, description, tags, keywords)
 - Inclusion in "Recently added" (sorted by `addedDate` desc)
 - Inclusion in "Featured tools" if `featured: true`
@@ -213,13 +213,13 @@ To add a new category:
    finance: {
      slug: 'finance',
      label: 'Finance',
-     description: 'Money tools — invoices, conversions, calculators.',
+     description: 'Money tools - invoices, conversions, calculators.',
      icon: '💰',
      order: 7,
    },
    ```
 
-The homepage's "Browse by category" section auto-includes the new category — no further changes.
+The homepage's "Browse by category" section auto-includes the new category - no further changes.
 
 ## Verifying
 
@@ -237,7 +237,7 @@ Then in dev:
 npm run dev
 # visit http://localhost:3000/tool/<your-slug>
 # visit http://localhost:3000/tool/<your-slug>/opengraph-image
-# visit http://localhost:3000/sitemap.xml — confirm your slug appears
+# visit http://localhost:3000/sitemap.xml - confirm your slug appears
 ```
 
 Optional: paste the live tool URL into Google's [Rich Results Test](https://search.google.com/test/rich-results) to validate the JSON-LD.
@@ -261,7 +261,7 @@ If your tool needs a large library (e.g. an image library, a PDF parser), import
 
 ### Reading the user's clipboard
 
-Always check `navigator.clipboard` exists — it's gated by HTTPS and isn't available everywhere.
+Always check `navigator.clipboard` exists - it's gated by HTTPS and isn't available everywhere.
 
 ```ts
 if (typeof navigator !== 'undefined' && navigator.clipboard) {
@@ -275,7 +275,7 @@ if (typeof navigator !== 'undefined' && navigator.clipboard) {
 if (typeof navigator !== 'undefined' && navigator.share) {
   await navigator.share({ title, text, url });
 } else {
-  // fallback — copy the URL
+  // fallback - copy the URL
   await navigator.clipboard?.writeText(url);
 }
 ```
