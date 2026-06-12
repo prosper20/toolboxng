@@ -3,17 +3,28 @@ import { base64EncodeDecode } from '@/tools/base64-encode-decode';
 import { bmiCalculator } from '@/tools/bmi-calculator';
 import { caseConverter } from '@/tools/case-converter';
 import { clickToCallLinkGenerator } from '@/tools/click-to-call-link-generator';
+import { cropImage } from '@/tools/crop-image';
 import { discountCalculator } from '@/tools/discount-calculator';
+import { fancyTextGenerator } from '@/tools/fancy-text-generator';
 import { hashGenerator } from '@/tools/hash-generator';
 import { hexToRgbConverter } from '@/tools/hex-to-rgb-converter';
+import { imageCompressor } from '@/tools/image-compressor';
+import { imageConverter } from '@/tools/image-converter';
+import { imageResizer } from '@/tools/image-resizer';
+import { imageToPdf } from '@/tools/image-to-pdf';
 import { jsonFormatter } from '@/tools/json-formatter';
 import { loanCalculator } from '@/tools/loan-calculator';
 import { loremIpsumGenerator } from '@/tools/lorem-ipsum-generator';
+import { mergePdf } from '@/tools/merge-pdf';
 import { nairaToWords } from '@/tools/naira-to-words';
 import { nigerianPhoneNumberFormatter } from '@/tools/nigerian-phone-number-formatter';
+import { onlineNotepad } from '@/tools/online-notepad';
+import { onlineTimer } from '@/tools/online-timer';
 import { passwordGenerator } from '@/tools/password-generator';
 import { percentageCalculator } from '@/tools/percentage-calculator';
+import { pomodoroTimer } from '@/tools/pomodoro-timer';
 import { qrCodeGenerator } from '@/tools/qr-code-generator';
+import { socialShareLinkGenerator } from '@/tools/social-share-link-generator';
 import { textToSlug } from '@/tools/text-to-slug';
 import { unixTimestampConverter } from '@/tools/unix-timestamp-converter';
 import { urlEncoderDecoder } from '@/tools/url-encoder-decoder';
@@ -24,6 +35,7 @@ import { vcardQrCodeGenerator } from '@/tools/vcard-qr-code-generator';
 import { whatsappLinkGenerator } from '@/tools/whatsapp-link-generator';
 import { whatsappQrCodeGenerator } from '@/tools/whatsapp-qr-code-generator';
 import { wordCounter } from '@/tools/word-counter';
+import { youtubeThumbnailDownloader } from '@/tools/youtube-thumbnail-downloader';
 import type { ToolConfig } from './types';
 
 /**
@@ -64,6 +76,18 @@ export const TOOLS: Record<string, ToolConfig> = {
   [loremIpsumGenerator.slug]: loremIpsumGenerator,
   [textToSlug.slug]: textToSlug,
   [hexToRgbConverter.slug]: hexToRgbConverter,
+  [imageCompressor.slug]: imageCompressor,
+  [imageResizer.slug]: imageResizer,
+  [imageConverter.slug]: imageConverter,
+  [cropImage.slug]: cropImage,
+  [imageToPdf.slug]: imageToPdf,
+  [mergePdf.slug]: mergePdf,
+  [fancyTextGenerator.slug]: fancyTextGenerator,
+  [youtubeThumbnailDownloader.slug]: youtubeThumbnailDownloader,
+  [socialShareLinkGenerator.slug]: socialShareLinkGenerator,
+  [pomodoroTimer.slug]: pomodoroTimer,
+  [onlineTimer.slug]: onlineTimer,
+  [onlineNotepad.slug]: onlineNotepad,
 };
 
 /**
