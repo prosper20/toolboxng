@@ -61,7 +61,7 @@ export const WhatsAppLinkGenerator = () => {
   };
 
   const inputClass =
-    'w-full rounded-xl border border-line bg-surface px-4 py-3 text-[15px] text-ink shadow-soft transition-all placeholder:text-ink-4 focus:border-brand focus:outline-none focus:ring-4 focus:ring-brand/15';
+    'w-full rounded-xl border border-line bg-surface px-4 py-3 text-[15px] text-ink shadow-soft transition-all placeholder:text-ink-4 focus:border-brand focus:outline-none';
 
   return (
     <div className="rounded-3xl border border-line bg-surface p-7 shadow-card sm:p-10">
