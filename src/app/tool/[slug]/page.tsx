@@ -12,17 +12,28 @@ import { SeoContent as Base64Seo } from '@/tools/base64-encode-decode/seo';
 import { SeoContent as BmiSeo } from '@/tools/bmi-calculator/seo';
 import { SeoContent as CaseConverterSeo } from '@/tools/case-converter/seo';
 import { SeoContent as ClickToCallSeo } from '@/tools/click-to-call-link-generator/seo';
+import { SeoContent as CropImageSeo } from '@/tools/crop-image/seo';
 import { SeoContent as DiscountSeo } from '@/tools/discount-calculator/seo';
+import { SeoContent as FancyTextSeo } from '@/tools/fancy-text-generator/seo';
 import { SeoContent as HashGeneratorSeo } from '@/tools/hash-generator/seo';
 import { SeoContent as HexToRgbSeo } from '@/tools/hex-to-rgb-converter/seo';
+import { SeoContent as ImageCompressorSeo } from '@/tools/image-compressor/seo';
+import { SeoContent as ImageConverterSeo } from '@/tools/image-converter/seo';
+import { SeoContent as ImageResizerSeo } from '@/tools/image-resizer/seo';
+import { SeoContent as ImageToPdfSeo } from '@/tools/image-to-pdf/seo';
 import { SeoContent as JsonFormatterSeo } from '@/tools/json-formatter/seo';
 import { SeoContent as LoanSeo } from '@/tools/loan-calculator/seo';
 import { SeoContent as LoremIpsumSeo } from '@/tools/lorem-ipsum-generator/seo';
+import { SeoContent as MergePdfSeo } from '@/tools/merge-pdf/seo';
 import { SeoContent as NairaToWordsSeo } from '@/tools/naira-to-words/seo';
 import { SeoContent as NigerianPhoneSeo } from '@/tools/nigerian-phone-number-formatter/seo';
+import { SeoContent as OnlineNotepadSeo } from '@/tools/online-notepad/seo';
+import { SeoContent as OnlineTimerSeo } from '@/tools/online-timer/seo';
 import { SeoContent as PasswordSeo } from '@/tools/password-generator/seo';
 import { SeoContent as PercentageCalculatorSeo } from '@/tools/percentage-calculator/seo';
+import { SeoContent as PomodoroSeo } from '@/tools/pomodoro-timer/seo';
 import { SeoContent as QrCodeSeo } from '@/tools/qr-code-generator/seo';
+import { SeoContent as SocialShareSeo } from '@/tools/social-share-link-generator/seo';
 import { SeoContent as TextToSlugSeo } from '@/tools/text-to-slug/seo';
 import { SeoContent as UnixTimestampSeo } from '@/tools/unix-timestamp-converter/seo';
 import { SeoContent as UrlEncoderSeo } from '@/tools/url-encoder-decoder/seo';
@@ -33,6 +44,7 @@ import { SeoContent as VcardQrSeo } from '@/tools/vcard-qr-code-generator/seo';
 import { SeoContent as WhatsAppSeo } from '@/tools/whatsapp-link-generator/seo';
 import { SeoContent as WhatsAppQrSeo } from '@/tools/whatsapp-qr-code-generator/seo';
 import { SeoContent as WordCounterSeo } from '@/tools/word-counter/seo';
+import { SeoContent as YoutubeThumbnailSeo } from '@/tools/youtube-thumbnail-downloader/seo';
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -96,6 +108,22 @@ const toolComponents: Record<string, ComponentType> = {
   ),
   'text-to-slug': dynamic(() => import('@/tools/text-to-slug/Tool').then((m) => m.TextToSlug)),
   'hex-to-rgb-converter': dynamic(() => import('@/tools/hex-to-rgb-converter/Tool').then((m) => m.HexToRgbConverter)),
+  'image-compressor': dynamic(() => import('@/tools/image-compressor/Tool').then((m) => m.ImageCompressor)),
+  'image-resizer': dynamic(() => import('@/tools/image-resizer/Tool').then((m) => m.ImageResizer)),
+  'image-converter': dynamic(() => import('@/tools/image-converter/Tool').then((m) => m.ImageConverter)),
+  'crop-image': dynamic(() => import('@/tools/crop-image/Tool').then((m) => m.CropImage)),
+  'image-to-pdf': dynamic(() => import('@/tools/image-to-pdf/Tool').then((m) => m.ImageToPdf)),
+  'merge-pdf': dynamic(() => import('@/tools/merge-pdf/Tool').then((m) => m.MergePdf)),
+  'fancy-text-generator': dynamic(() => import('@/tools/fancy-text-generator/Tool').then((m) => m.FancyTextGenerator)),
+  'youtube-thumbnail-downloader': dynamic(() =>
+    import('@/tools/youtube-thumbnail-downloader/Tool').then((m) => m.YoutubeThumbnailDownloader),
+  ),
+  'social-share-link-generator': dynamic(() =>
+    import('@/tools/social-share-link-generator/Tool').then((m) => m.SocialShareLinkGenerator),
+  ),
+  'pomodoro-timer': dynamic(() => import('@/tools/pomodoro-timer/Tool').then((m) => m.PomodoroTimer)),
+  'online-timer': dynamic(() => import('@/tools/online-timer/Tool').then((m) => m.OnlineTimer)),
+  'online-notepad': dynamic(() => import('@/tools/online-notepad/Tool').then((m) => m.OnlineNotepad)),
 };
 
 /**
@@ -129,6 +157,18 @@ const toolSeoContent: Record<string, ComponentType> = {
   'lorem-ipsum-generator': LoremIpsumSeo,
   'text-to-slug': TextToSlugSeo,
   'hex-to-rgb-converter': HexToRgbSeo,
+  'image-compressor': ImageCompressorSeo,
+  'image-resizer': ImageResizerSeo,
+  'image-converter': ImageConverterSeo,
+  'crop-image': CropImageSeo,
+  'image-to-pdf': ImageToPdfSeo,
+  'merge-pdf': MergePdfSeo,
+  'fancy-text-generator': FancyTextSeo,
+  'youtube-thumbnail-downloader': YoutubeThumbnailSeo,
+  'social-share-link-generator': SocialShareSeo,
+  'pomodoro-timer': PomodoroSeo,
+  'online-timer': OnlineTimerSeo,
+  'online-notepad': OnlineNotepadSeo,
 };
 
 export const dynamicParams = false;
