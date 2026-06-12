@@ -3,6 +3,7 @@ import dynamic from 'next/dynamic';
 import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import type { ComponentType } from 'react';
+import { AdSlot } from '@/components/ads/AdSlot';
 import { Container } from '@/components/layout/Container';
 import { ToolLayout } from '@/components/tools/ToolLayout';
 import { ToolSEOContent } from '@/components/tools/ToolSEOContent';
@@ -78,18 +79,32 @@ export default async function ToolPage(props: { params: Promise<{ slug: string }
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
       ) : null}
-      <ToolLayout
-        tool={tool}
-        seoContent={
-          SeoComponent ? (
-            <ToolSEOContent>
-              <SeoComponent />
-            </ToolSEOContent>
-          ) : undefined
-        }
-      >
-        <ToolComponent />
-      </ToolLayout>
+      <div className="lg:grid lg:grid-cols-[160px_minmax(0,1fr)_160px] lg:gap-8 xl:gap-10">
+        <aside aria-label="Sidebar advertisement" className="hidden lg:block">
+          <div className="sticky top-20">
+            <AdSlot slot="tool-rail-left" format="vertical" minHeight={600} />
+          </div>
+        </aside>
+        <div className="min-w-0">
+          <ToolLayout
+            tool={tool}
+            seoContent={
+              SeoComponent ? (
+                <ToolSEOContent>
+                  <SeoComponent />
+                </ToolSEOContent>
+              ) : undefined
+            }
+          >
+            <ToolComponent />
+          </ToolLayout>
+        </div>
+        <aside aria-label="Sidebar advertisement" className="hidden lg:block">
+          <div className="sticky top-20">
+            <AdSlot slot="tool-rail-right" format="vertical" minHeight={600} />
+          </div>
+        </aside>
+      </div>
     </Container>
   );
 }

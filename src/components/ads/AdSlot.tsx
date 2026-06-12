@@ -1,5 +1,7 @@
+import type { AdSlotKey } from '@/utils/ads/slots';
 import Script from 'next/script';
 import { Env } from '@/libs/Env';
+import { AD_SLOTS } from '@/utils/ads/slots';
 
 /**
  * Renders a single AdSense slot. The outer div reserves vertical space
@@ -11,17 +13,18 @@ import { Env } from '@/libs/Env';
  * layout debugging stays easy.
  */
 export const AdSlot = (props: {
-  slot: string;
+  slot: AdSlotKey;
   format?: 'auto' | 'rectangle' | 'horizontal' | 'vertical';
   minHeight?: number;
   className?: string;
 }) => {
   const client = Env.NEXT_PUBLIC_ADSENSE_CLIENT;
+  const adSlotId = AD_SLOTS[props.slot];
   const minHeight = props.minHeight ?? 250;
   const wrapperClass = `w-full ${props.className ?? ''}`;
   const style = { minHeight: `${minHeight}px` };
 
-  if (!client) {
+  if (!client || !adSlotId) {
     return (
       <div
         className={`${wrapperClass} flex items-center justify-center rounded-2xl border border-dashed border-line bg-surface-2/40 text-[11px] font-medium uppercase tracking-wider text-ink-4`}
@@ -38,7 +41,7 @@ export const AdSlot = (props: {
         className="adsbygoogle"
         style={{ display: 'block', minHeight: `${minHeight}px` }}
         data-ad-client={client}
-        data-ad-slot={props.slot}
+        data-ad-slot={adSlotId}
         data-ad-format={props.format ?? 'auto'}
         data-full-width-responsive="true"
       />

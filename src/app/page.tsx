@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { AdSlot } from '@/components/ads/AdSlot';
 import { Container } from '@/components/layout/Container';
 import { ToolGrid } from '@/components/tools/ToolGrid';
 import { ToolHero } from '@/components/tools/ToolHero';
@@ -120,6 +121,10 @@ export default function HomePage() {
             </li>
           </ul>
         </ToolSEOContent>
+      </div>
+
+      <div className="mt-20">
+        <AdSlot slot="homepage-bottom" />
       </div>
     </Container>
   );
